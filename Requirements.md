@@ -20,9 +20,9 @@ This document defines the desired scope of this project
 - `GET /newspapers/:name/news/:id` - retrieves data for a particular news flash
 
 - `GET /news` - implemented with SSE
-  * the `id` will be a unique id
-  * the `event` will be the `newspaper`
-  * the `data` will be the _news flash_ in json format
+  * field `id` will be a unique id
+  * field `event` will be the `newspaper`
+  * field `data` will be the _news flash_ in json format
 
 ## Entities
 ### Newspapers
